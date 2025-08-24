@@ -1,9 +1,6 @@
 # Remote ProOps Website
 
 *Professional operations services for YC startups*
-
-[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com/jayadharunr-5487s-projects/v0-pointer-ai-website)
-
 ## Overview
 
 Remote ProOps provides comprehensive operations support for growing startups. Our website showcases our service packages and allows potential clients to book consultations through an integrated email system.
